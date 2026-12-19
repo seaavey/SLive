@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Seaavey LIVE
+GenericName=Live Streaming Client
+Comment=Native Linux TikTok LIVE and RTMP streaming client
+Exec=seaavey-live
+Icon=id.seaavey.Live
+Terminal=false
+Categories=AudioVideo;Video;Recorder;
+Keywords=stream;live;tiktok;rtmp;gstreamer;wayland;pipewire;
+StartupNotify=true

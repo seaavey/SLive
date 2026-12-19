@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a crash, capture issue, encoding failure, or UI bug in Seaavey LIVE
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!CAUTION]
+        > **Never paste your RTMP stream key or TikTok session cookies into an issue.**
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Launch `seaavey-live`
+        2. Select source...
+        3. Click...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: System environment
+      description: Distro, Wayland/X11 compositor, GPU, and GTK4/GStreamer versions.
+      placeholder: |
+        - OS / Distro: Arch Linux
+        - Session / Compositor: Wayland (Hyprland) / X11
+        - GPU / Encoder: Intel / AMD VA-API / NVIDIA NVENC / x264
+        - Version: 0.1.0 / AppImage or source build
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Terminal output (redact any sensitive URLs or tokens)
+      render: shell

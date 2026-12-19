@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>id.seaavey.Live</id>
+  <name>Seaavey LIVE</name>
+  <summary>Native Linux TikTok LIVE and RTMP streaming client</summary>
+  <developer id="id.seaavey">
+    <name>Seaavey</name>
+  </developer>
+  <description>
+    <p>Seaavey LIVE is a native Linux desktop streaming application written in C with GTK4 and GStreamer, without OBS or a browser runtime.</p>
+    <p>It supports Wayland screen and window capture via XDG Desktop Portal and PipeWire, X11 capture, and V4L2 webcams alongside 9:16 portrait and 16:9 landscape presets, hardware H.264 encoding (VA-API, NVENC, Quick Sync) with x264 fallback, independent microphone and desktop monitor mixing, offline FLV test recording, and memory-only stream keys.</p>
+  </description>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <url type="homepage">https://github.com/seaavey/seaavey-live</url>
+  <url type="bugtracker">https://github.com/seaavey/seaavey-live/issues</url>
+  <url type="vcs-browser">https://github.com/seaavey/seaavey-live</url>
+  <launchable type="desktop-id">id.seaavey.Live.desktop</launchable>
+  <provides>
+    <binary>seaavey-live</binary>
+  </provides>
+  <releases>
+    <release version="0.1.0" date="2026-12-19">
+      <description>
+        <p>Initial release featuring Wayland/PipeWire, X11, and V4L2 capture, 9:16 and 16:9 output presets, hardware H.264 encoding with x264 fallback, and offline FLV local test recording.</p>
+      </description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

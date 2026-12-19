@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install build and runtime dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            meson ninja-build pkg-config \
+            libgtk-4-dev \
+            libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
+            gstreamer1.0-plugins-base gstreamer1.0-plugins-good \
+            gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly \
+            gstreamer1.0-libav gstreamer1.0-pulseaudio \
+            libpulse-dev libx11-dev \
+            appstream desktop-file-utils
+
+      - name: Configure
+        run: meson setup _build -Dbuildtype=debugoptimized
+
+      - name: Build
+        run: ninja -C _build
+
+      - name: Test
+        run: meson test -C _build --print-errorlogs
+
+      - name: Validate desktop and AppStream metadata
+        run: |
+          desktop-file-validate data/id.seaavey.Live.desktop
+          appstreamcli validate --no-net data/id.seaavey.Live.appdata.xml

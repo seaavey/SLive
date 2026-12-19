@@ -1,0 +1,29 @@
+# Meson build directories
+/_build/
+/_build-*/
+/build/
+/builddir/
+
+# Packaging artifacts
+/dist/
+*.AppImage
+
+# Local test recordings, logs, and core dumps
+*.flv
+*.mp4
+*.mkv
+*.log
+core
+core.*
+
+# Compiled objects and editor/IDE files
+*.o
+*.d
+*.a
+*.so
+*.swp
+*~
+.DS_Store
+.vscode/
+.idea/
+compile_commands.json
