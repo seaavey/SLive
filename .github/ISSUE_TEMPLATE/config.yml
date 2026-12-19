@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security vulnerability report
-    url: https://github.com/seaavey/seaavey-live/security/advisories/new
+    url: https://github.com/seaavey/SLive/security/advisories/new
     about: Privately report security issues or stream key leaks

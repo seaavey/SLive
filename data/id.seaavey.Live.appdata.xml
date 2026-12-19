@@ -12,9 +12,9 @@
   </description>
   <metadata_license>MIT</metadata_license>
   <project_license>MIT</project_license>
-  <url type="homepage">https://github.com/seaavey/seaavey-live</url>
-  <url type="bugtracker">https://github.com/seaavey/seaavey-live/issues</url>
-  <url type="vcs-browser">https://github.com/seaavey/seaavey-live</url>
+  <url type="homepage">https://github.com/seaavey/SLive</url>
+  <url type="bugtracker">https://github.com/seaavey/SLive/issues</url>
+  <url type="vcs-browser">https://github.com/seaavey/SLive</url>
   <launchable type="desktop-id">id.seaavey.Live.desktop</launchable>
   <provides>
     <binary>seaavey-live</binary>

@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest an improvement or new capability for Seaavey LIVE
+description: Suggest an improvement or new capability for SLive
 labels: ["enhancement"]
 body:
   - type: textarea

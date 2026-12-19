@@ -60,7 +60,7 @@ acting as an appointed representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the project maintainers by opening a private contact or GitHub
-Security Advisory at `https://github.com/seaavey/seaavey-live/security/advisories/new`.
+Security Advisory at `https://github.com/seaavey/SLive/security/advisories/new`.
 All complaints will be reviewed and investigated promptly and fairly.
 
 All project maintainers are obligated to respect the privacy and security of the

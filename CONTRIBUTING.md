@@ -1,6 +1,6 @@
-# Contributing to Seaavey LIVE
+# Contributing to SLive
 
-Thank you for your interest in contributing to Seaavey LIVE.
+Thank you for your interest in contributing to SLive.
 
 ## Development setup
 

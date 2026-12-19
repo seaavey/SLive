@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a crash, capture issue, encoding failure, or UI bug in Seaavey LIVE
+description: Report a crash, capture issue, encoding failure, or UI bug in SLive
 labels: ["bug"]
 body:
   - type: markdown

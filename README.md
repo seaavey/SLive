@@ -1,13 +1,13 @@
-# Seaavey LIVE
+# SLive
 
 > Native Linux desktop app in C, GTK4, and GStreamer for low-overhead TikTok LIVE and RTMP streaming — without OBS, Electron, or a browser.
 
-[![CI](https://github.com/seaavey/seaavey-live/actions/workflows/ci.yml/badge.svg)](https://github.com/seaavey/seaavey-live/actions/workflows/ci.yml)
+[![CI](https://github.com/seaavey/SLive/actions/workflows/ci.yml/badge.svg)](https://github.com/seaavey/SLive/actions/workflows/ci.yml)
 ![Version](https://img.shields.io/badge/version-0.1.0-1f6feb?style=flat-square)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Wayland%20%7C%20X11-555555?style=flat-square)
 
-**Seaavey LIVE** gives Linux streamers direct Wayland/PipeWire and X11 capture with hardware-accelerated H.264 encoding in a compact GTK4 interface. Stream keys remain strictly in memory — never written to config files, logs, or error messages.
+**SLive** (Seaavey LIVE) gives Linux streamers direct Wayland/PipeWire and X11 capture with hardware-accelerated H.264 encoding in a compact GTK4 interface. Stream keys remain strictly in memory — never written to config files, logs, or error messages.
 
 > [!NOTE]
 > Repository documentation and desktop metadata are in English; the graphical interface and CLI help text are currently localized in Indonesian.
@@ -19,7 +19,7 @@ Install build dependencies (Arch Linux example):
 ```bash
 sudo pacman -S --needed base-devel meson ninja pkgconf \
   gtk4 gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly \
-  gst-plugin-va gst-plugin-gtk4 libpulse
+  gst-plugin-va gst-plugin-gtk4 gst-plugin-pipewire libpulse
 ```
 
 For Wayland screen and window capture, install `xdg-desktop-portal` plus your compositor backend (`xdg-desktop-portal-hyprland`, `xdg-desktop-portal-gnome`, or `xdg-desktop-portal-kde`).
@@ -98,7 +98,7 @@ meson test -C _build --print-errorlogs
 ## Project layout
 
 ```text
-seaavey-live/
+SLive/
 ├── .github/          CI workflow, issue forms, pull request template
 ├── data/             GTK4 stylesheet, GResource manifest, desktop entry, AppStream XML, SVG icon
 ├── packaging/        AppImage build script and packaging notes
